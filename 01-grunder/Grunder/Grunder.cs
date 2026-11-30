@@ -137,7 +137,15 @@ public static class Ovningar
     public static int AntalJamnaUppTill(int n)
     {
         // Skriv din kod här
-        throw new NotImplementedException();
+        int summa = 0;
+        for (int i = 1; i <= n; i++)
+        {
+            if (i % 2 == 0)
+            {
+                summa++;
+            }
+        }
+        return summa;
     }
 
     /// <summary>
@@ -151,7 +159,7 @@ public static class Ovningar
     public static int[] Gangertabell(int tal)
     {
         // Skriv din kod här
-        throw new NotImplementedException();
+        int[] tabell = new int[10];
     }
 
     // =====================================================================
