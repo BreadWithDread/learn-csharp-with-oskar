@@ -182,7 +182,14 @@ public static class Ovningar
     public static int Summa(int[] tal)
     {
         // Skriv din kod här
-        throw new NotImplementedException();
+        int summa = 0;
+
+        foreach (int nummer in tal)
+        {
+            summa += nummer;
+        }
+        return summa;
+
     }
 
     /// <summary>
